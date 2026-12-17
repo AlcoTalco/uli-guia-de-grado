@@ -51,6 +51,8 @@ Para mi proyecto final de inteligencia artificial construí Uli, un chatbot univ
 
 La interfaz web se ejecuta localmente. El repositorio incluye las plantillas y los estilos originales para reproducirla.
 
+**Validación del laboratorio original (v4):** ejecuté la aplicación local con TinyLlama 1.1B, PyTorch con soporte CUDA y el servidor Flask. Las consultas de prueba sobre opciones de grado y requisitos de diplomado para Ingeniería de Sistemas devolvieron HTTP 200; el modelo clasificó y revisó la primera consulta, y se confirmó inferencia local en ambas. Esta prueba corresponde al laboratorio original, no a una nueva ejecución de la versión pública. Las capturas del navegador siguen pendientes.
+
 <p align="right">(<a href="#readme-top">volver arriba</a>)</p>
 
 ## Arquitectura
