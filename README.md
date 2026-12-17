@@ -45,13 +45,17 @@ Para mi proyecto final de inteligencia artificial construí Uli, un chatbot univ
 
 ### Capturas de pantalla
 
-<p align="center"><img src="./assets/cover.jpg" alt="Portada gráfica de Uli" width="500" /></p>
+![Pantalla inicial de Uli ejecutándose localmente](https://github.com/user-attachments/assets/3945c9f6-cf68-4718-a025-f73f9ab7e0a5)
 
-*Portada gráfica de Uli. Captura de la interfaz pendiente.*
+*Pantalla inicial del laboratorio original.*
+
+![Consulta real de opciones de grado para Ingeniería de Sistemas](https://github.com/user-attachments/assets/2fbb42b9-e47a-4af5-83ef-47634cd4624a)
+
+*Respuesta del chatbot con modalidades y fuentes consultables.*
 
 La interfaz web se ejecuta localmente. El repositorio incluye las plantillas y los estilos originales para reproducirla.
 
-**Validación del laboratorio original (v4):** ejecuté la aplicación local con TinyLlama 1.1B, PyTorch con soporte CUDA y el servidor Flask. Las consultas de prueba sobre opciones de grado y requisitos de diplomado para Ingeniería de Sistemas devolvieron HTTP 200; el modelo clasificó y revisó la primera consulta, y se confirmó inferencia local en ambas. Esta prueba corresponde al laboratorio original, no a una nueva ejecución de la versión pública. Las capturas del navegador siguen pendientes.
+**Validación del laboratorio original (v4):** ejecuté la aplicación local con TinyLlama 1.1B, PyTorch con soporte CUDA y el servidor Flask. Las consultas de prueba sobre opciones de grado y requisitos de diplomado para Ingeniería de Sistemas devolvieron HTTP 200; el modelo clasificó y revisó la primera consulta, y se confirmó inferencia local en ambas. Esta prueba corresponde al laboratorio original, no a una nueva ejecución de la versión pública. Las capturas anteriores fueron tomadas durante la ejecución real en el navegador.
 
 <p align="right">(<a href="#readme-top">volver arriba</a>)</p>
 
