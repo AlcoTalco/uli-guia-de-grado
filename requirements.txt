@@ -1,0 +1,5 @@
+Flask>=3,<4
+torch>=2.2
+transformers>=4.45,<5
+accelerate>=0.30
+huggingface_hub>=0.25

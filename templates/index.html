@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8f4">
+  <title>Uli · Guía de grado</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Uli, inicio">
+        <span class="avatar brand-icon" aria-hidden="true">🦊</span>
+        <span>Uli<span class="brand-period">.</span></span>
+      </a>
+      <span class="brand-caption">Guía de grado</span>
+      <span class="top-context">Ingeniería de Sistemas <span class="dot-divider">·</span> Cali</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="left-side" aria-label="Explorar opciones">
+      <details class="side-card" open data-responsive>
+        <summary>Explorar modalidades</summary>
+        <div class="side-body options">
+          {% for label, question in menu %}
+          <button class="side-option {% if loop.last %}highlight{% endif %}" type="button" data-question="{{ question }}">
+            <span>{{ label }}</span><span aria-hidden="true">↗</span>
+          </button>
+          {% endfor %}
+        </div>
+      </details>
+      <div class="scope-note">
+        <p><strong>¿Cómo usarlo?</strong></p>
+        <p>Escribe una pregunta sobre una opción de grado. También puedes comparar dos modalidades o preguntar por requisitos, duración o pasos.</p>
+      </div>
+    </aside>
+
+    <section class="chat-card" aria-label="Chat con Uli">
+      <header class="chat-header">
+        <div>
+          <h1>Guía de grado</h1>
+          <p>Universidad Libre <span class="dot-divider">·</span> Seccional Cali</p>
+        </div>
+        <button class="restart" type="button" id="restart" aria-label="Limpiar conversación" title="Limpiar conversación">↻</button>
+      </header>
+
+      <div class="chat-log" id="chat-log" role="log" aria-label="Conversación" aria-live="polite" aria-relevant="additions">
+        <div class="welcome" id="welcome">
+          <span class="avatar welcome-avatar" aria-hidden="true">🦊</span>
+          <div class="welcome-copy">
+            <p class="speaker">Uli</p>
+            <h2>¡Hola! Soy Uli.</h2>
+            <p>Te ayudo a explorar las opciones de grado de Ingeniería de Sistemas en Cali.</p>
+            <div class="welcome-actions">
+              <button type="button" data-question="¿Qué opciones de grado tengo?">Ver opciones <span aria-hidden="true">↗</span></button>
+              <button type="button" data-question="¿Qué diferencia hay entre semillero y auxiliar?">Comparar modalidades <span aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="composer" id="composer">
+        <label class="screen-reader" for="message">Pregunta sobre opciones de grado</label>
+        <div class="field">
+          <textarea id="message" name="message" rows="1" maxlength="350" placeholder="Escribe tu pregunta sobre opciones de grado…" required></textarea>
+          <button type="submit" id="send" title="Enviar mensaje" aria-label="Enviar mensaje">↑</button>
+        </div>
+        <div class="chat-meta">
+          <span>Proyecto académico</span>
+          <span id="model-state"><i aria-hidden="true"></i> TinyLlama local</span>
+        </div>
+      </form>
+    </section>
+
+    <aside class="right-side" aria-label="Preguntas y fuentes">
+      <details class="side-card" open data-responsive>
+        <summary>Preguntas frecuentes</summary>
+        <div class="side-body">
+          {% for question, label in faq %}
+          <button class="faq" type="button" data-question="{{ question }}"><span>{{ label }}</span><span aria-hidden="true">↗</span></button>
+          {% endfor %}
+        </div>
+      </details>
+      <details class="side-card resources" open data-responsive>
+        <summary>Fuentes oficiales</summary>
+        <div class="side-body">
+          {% for key in ["acuerdo", "facultad", "grados"] %}
+          <a href="{{ sources[key][1] }}" target="_blank" rel="noopener noreferrer"><span>{{ sources[key][0].split(' · ')[0] }}</span><span aria-hidden="true">↗</span></a>
+          {% endfor %}
+        </div>
+      </details>
+    </aside>
+  </main>
+</body>
+</html>

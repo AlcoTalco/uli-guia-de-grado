@@ -1,0 +1,104 @@
+{
+  "sources": {
+    "acuerdo": ["Acuerdo 5 de 2023 · Universidad Libre", "https://www.unilibre.edu.co/normativas/acuerdo-n-o-5-de-2023/"],
+    "facultad": ["Facultad de Ingeniería · Cali", "https://www.unilibre.edu.co/cali/facultad-de-ingenieria/"],
+    "programa": ["Ingeniería de Sistemas · Cali", "https://www.unilibre.edu.co/pregrados/ingenieria-de-sistemas-cali/"],
+    "grados": ["Trámites de grados · Cali", "https://www.unilibre.edu.co/cali/grados/"],
+    "semillero": ["Semillero de IA y Robótica · Ingeniería Cali", "https://inv-centenario.unilibre.edu.co/PSemilleros/Ver/1571"],
+    "convocatoria": ["Aval de semilleros y auxiliares 2026-1 · Cali", "https://www.unilibre.edu.co/noticias/convocatoria-para-el-aval-de-semilleros-y-auxiliares-de-investigacion-2026/"],
+    "coterminal": ["Resolución 2 de 2026 · Coterminales", "https://www.unilibre.edu.co/normativas/resolucion-n-o-2-de-2026/"],
+    "coterminal2": ["Resolución 45 de 2025 · Coterminales", "https://www.unilibre.edu.co/normativas/resolucion-n-o-45-de-2025/"],
+    "diplomado": ["Resolución 22 de 2024 · Referencia P0063", "https://www.unilibre.edu.co/normativas/resolucion-n-o-22-de-2024/"],
+    "tarifas": ["Derechos pecuniarios 2026 · Artículo 14", "https://www.unilibre.edu.co/normativas/resolucion-n-o-43-de-2025-derechos-pecuniarios-2026/"],
+    "poitiers": ["Convocatoria 2026-008 · Universidad de Poitiers", "https://www.unilibre.edu.co/wp-content/uploads/2026/03/ORI-2026-008.pdf"]
+  },
+  "options": [
+    {
+      "id": "monografia", "name": "Monografía", "status": "Marco nacional",
+      "summary": "Es un trabajo de investigación escrito que se sustenta ante un comité. El acuerdo nacional prevé hasta dos estudiantes.",
+      "requirements": "La investigación se desarrolla con acompañamiento de un profesor. El comité designado por el Centro de Investigaciones evalúa la monografía.",
+      "steps": "Consulta al Centro de Investigaciones de Ingeniería Cali por el formato del anteproyecto, el tutor y el trámite para tu plan de estudios.",
+      "sources": ["acuerdo", "facultad"]
+    },
+    {
+      "id": "articulo", "name": "Artículo de investigación", "status": "Marco nacional",
+      "summary": "El acuerdo contempla un artículo aprobado para publicación, publicado en una revista indexada o un documento académico con estructura de artículo.",
+      "requirements": "El reglamento prevé hasta dos estudiantes y la dirección de un tutor designado por la Universidad.",
+      "steps": "Confirma con el Centro de Investigaciones de Ingeniería Cali si esta ruta está habilitada para tu plan y qué formato debes presentar.",
+      "sources": ["acuerdo", "facultad"]
+    },
+    {
+      "id": "semillero", "name": "Semillero de investigación", "status": "Evidencia en Cali",
+      "summary": "Participas en un semillero avalado, con liderazgo de un profesor de planta. Ingeniería Cali tiene registrado un semillero de IA y Robótica que menciona opción de grado.",
+      "duration": "El acuerdo nacional exige al menos tres periodos académicos en un semillero avalado.",
+      "requirements": "El marco nacional exige vinculación durante al menos tres periodos y un informe de participación con los productos correspondientes para evaluación.",
+      "steps": "Consulta al Centro de Investigaciones de Ingeniería Cali qué grupos reciben estudiantes y cómo registrar tu participación como opción de grado.",
+      "sources": ["acuerdo", "semillero", "convocatoria"]
+    },
+    {
+      "id": "auxiliar", "name": "Auxiliar de investigación", "status": "Evidencia en Cali",
+      "summary": "Te vinculas como auxiliar a un proyecto de investigación avalado por la Universidad. Cali publicó una convocatoria de aval para esta figura en 2026-1.",
+      "duration": "El acuerdo nacional exige al menos dos periodos académicos.",
+      "requirements": "Se requiere un proyecto avalado, dirección de un tutor y un informe final que describa tu aporte y sus resultados.",
+      "steps": "Consulta con el Centro de Investigaciones de Ingeniería Cali los proyectos disponibles y el trámite de vinculación para tu plan.",
+      "sources": ["acuerdo", "convocatoria", "facultad"]
+    },
+    {
+      "id": "coterminal", "name": "Coterminal", "status": "Marco nacional",
+      "summary": "Consiste en cursar la totalidad de los créditos del primer semestre de una especialización o maestría, conforme a la reglamentación interna.",
+      "duration": "Abarca la totalidad de los créditos del primer semestre del posgrado elegido.",
+      "requirements": "La Resolución 2 de 2026 señala un mínimo del 75 % de créditos aprobados y promedio acumulado mínimo de 3,5 para especialización o 3,8 para maestría. La Resolución 45 de 2025 contempla la condición de egresado no graduado para la modalidad de grado. Confirma con Ingeniería Cali cómo aplican en tu caso.",
+      "steps": "Consulta a Ingeniería Cali por la elegibilidad para tu plan, los posgrados admitidos y el trámite de matrícula.",
+      "cost": "La resolución de derechos pecuniarios de 2026 indica que el valor depende del posgrado. No tengo una tarifa verificada para un programa concreto.",
+      "sources": ["acuerdo", "coterminal", "coterminal2", "tarifas"]
+    },
+    {
+      "id": "diplomado", "name": "Diplomado", "status": "Antecedente en Sistemas Cali",
+      "summary": "La resolución de derechos de 2025 registra un diplomado de opción de grado para Ingeniería de Sistemas en Cali. La oferta vigente para tu plan debe confirmarse.",
+      "duration": "El artículo 10 establece al menos 120 horas presenciales para la modalidad que regula.",
+      "requirements": "La modalidad del artículo 10 se dirige a egresados no graduados desvinculados durante dos años e incluye un trabajo escrito. Consulta la aplicación y oferta a tu plan con Ingeniería Cali.",
+      "steps": "Pide a la Facultad el listado de diplomados reconocidos como opción de grado, con sus condiciones y fechas.",
+      "sources": ["acuerdo", "diplomado", "facultad"]
+    },
+    {
+      "id": "emprendimiento", "name": "Plan de negocios", "status": "Marco nacional",
+      "summary": "El artículo 14 contempla la ruta de emprendimiento e innovación bajo las condiciones allí descritas.",
+      "requirements": "El acuerdo contempla proyectos que se desarrollan y ponen en marcha, o proyectos y empresas estudiantiles admitidos en determinados programas públicos de competitividad e innovación.",
+      "steps": "Consulta a Ingeniería Cali el mecanismo de aval, los entregables y el comité que evalúa la propuesta.",
+      "sources": ["acuerdo", "facultad"]
+    },
+    {
+      "id": "doble", "name": "Doble titulación", "status": "Marco nacional",
+      "summary": "Se realiza mediante un convenio. Sistemas tuvo una convocatoria con la Universidad de Poitiers que cerró el 23 de abril de 2026. La cobertura actual para Cali requiere confirmación.",
+      "steps": "Consulta a Ingeniería Cali y a la Oficina de Relaciones Interinstitucionales por convenios vigentes y su reconocimiento para tu plan.",
+      "sources": ["acuerdo", "poitiers", "facultad"]
+    },
+    {
+      "id": "internacional", "name": "Curso internacional", "status": "Marco nacional",
+      "summary": "Es una opción de movilidad vinculada al campo de tu programa, ofertada por la Oficina de Relaciones Interinstitucionales.",
+      "requirements": "El acuerdo prevé al menos 120 horas en una universidad extranjera y la entrega de un producto académico.",
+      "duration": "El acuerdo nacional prevé al menos 120 horas.",
+      "steps": "Confirma con Ingeniería Cali si existe una convocatoria cuyo curso se reconozca para tu plan.",
+      "sources": ["acuerdo", "facultad"]
+    },
+    {
+      "id": "practica", "name": "Práctica laboral", "status": "Marco nacional",
+      "summary": "El acuerdo regula una práctica como opción de grado para egresados no graduados, previamente autorizada por el programa. La práctica curricular es un requisito distinto.",
+      "requirements": "El reglamento prevé autorización del programa y actividades relacionadas con el campo de formación.",
+      "steps": "Consulta si esta modalidad aplica a tu plan de Sistemas Cali y cómo se obtiene autorización.",
+      "sources": ["acuerdo", "facultad"]
+    },
+    {
+      "id": "promedio", "name": "Rendimiento académico superior", "status": "Marco nacional",
+      "summary": "El acuerdo nacional contempla una opción por rendimiento académico para egresados no graduados. La aplicación en Sistemas Cali requiere confirmación.",
+      "requirements": "El acuerdo exige aprobar todos los créditos del plan, no haber reprobado ninguna asignatura y un promedio acumulado mínimo de 4,6.",
+      "sources": ["acuerdo", "facultad"]
+    },
+    {
+      "id": "saberpro", "name": "Resultados de Saber Pro", "status": "Marco nacional",
+      "summary": "El acuerdo nacional contempla una opción por resultados de Saber Pro para egresados no graduados. La aplicación en Sistemas Cali requiere confirmación.",
+      "requirements": "El acuerdo exige percentil de al menos 75 en competencias genéricas y de al menos 80 en cada competencia específica, o su equivalente.",
+      "sources": ["acuerdo", "facultad"]
+    }
+  ]
+}
