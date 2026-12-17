@@ -45,11 +45,11 @@ Para mi proyecto final de inteligencia artificial construí Uli, un chatbot univ
 
 ### Capturas de pantalla
 
-![Pantalla inicial de Uli ejecutándose localmente](https://github.com/user-attachments/assets/3945c9f6-cf68-4718-a025-f73f9ab7e0a5)
+![Pantalla inicial de Uli ejecutándose localmente](https://github.com/user-attachments/assets/410e33b0-aadc-416b-bab8-c96ed8ce9e42)
 
 *Pantalla inicial del laboratorio original.*
 
-![Consulta real de opciones de grado para Ingeniería de Sistemas](https://github.com/user-attachments/assets/2fbb42b9-e47a-4af5-83ef-47634cd4624a)
+![Consulta real de opciones de grado para Ingeniería de Sistemas](https://github.com/user-attachments/assets/f7568eb4-3e98-43ca-9ebc-42a34a04546e)
 
 *Respuesta del chatbot con modalidades y fuentes consultables.*
 
